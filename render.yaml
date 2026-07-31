@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: nail-salon-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: TELEGRAM_BOT_TOKEN
+        value: placeholder
+      - key: SALON_CHAT_ID
+        value: placeholder
+      - key: DATABASE_URL
+        value: sqlite:///nail_salon.db
